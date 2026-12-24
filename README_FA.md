@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# NutriAssist: دستیار هوشمند متخصص تغذیه
+# NutriAssist، دستیار متخصص تغذیه
 
 [English version](README.md)
 
