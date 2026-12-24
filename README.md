@@ -25,7 +25,7 @@ A nutritionist copies numbers from a body composition sheet, calculates energy n
 
 ## About the demo
 
-The demo runs in the browser, in Persian and English. The patients are made up, and the AI answers and calculations were prepared in advance. Its plans are samples, not medical advice. Food values come from [USDA FoodData Central](https://fdc.nal.usda.gov/).
+The demo is available on request; you can reach me through [my GitHub profile](https://github.com/eli-tak). It runs in the browser, in Persian and English. The patients are made up, and the AI answers and calculations were prepared in advance. Its plans are samples, not medical advice. Food values come from [USDA FoodData Central](https://fdc.nal.usda.gov/).
 
 ## Technology
 
