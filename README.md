@@ -1,4 +1,4 @@
-# NutriAssist, an assistant for nutritionists
+# NutriAssist, an AI assistant for nutritionists
 
 [نسخه‌ی فارسی](README_FA.md)
 
